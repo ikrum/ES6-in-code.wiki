@@ -1,15 +1,5 @@
 Roadmap
 
-* map.js // map and WeakMap
-
-* set.js // set and weakSet
-
-* loop.js		//for of Loop
-
-* modules.js
-
-* function.js // Default Function Arguments, return multiple values
-
 * reflect.js
 
 * spreadOperator.js
